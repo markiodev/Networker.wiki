@@ -1,6 +1,6 @@
 Packet handlers are registered by the IOC container which means you can inject anything which has been registered. By default the PacketHandlerBase<TPacket> class requires the IPacketSerialiser.
 
-Tasks are executed asynchronously using a Task.
+Packet handling operations are executed asynchronously using a Task.
 
 ````csharp
 public class PingPacketHandler : PacketHandlerBase<PingPacket>
