@@ -2,10 +2,10 @@
 * [Basic Tutorial](TBA)
 
 # How-to
-* [Create a Server](TBA)
-* [Create a Client](TBA)
-* [Create a Packet](TBA)
-* [Create a Packet Handler](TBA)
+* [Create a Server](Create-a-New-Server)
+* [Create a Client](Create-a-New-Client)
+* [Create a Packet](Create-a-New-Packet)
+* [Create a Packet Handler](Create-a-New-Packet-Handler)
 * [Write Logs](TBA)
 
 # Advanced
