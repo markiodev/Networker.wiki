@@ -7,7 +7,7 @@
 * [Packets](Packets)
 * [Packet Handler](Packet-Handler)
 * [Packet Handler Module](Packet-Handler-Module)
-* [Logging](TBA)
+* [Logging](Logging)
 
 # Advanced
 * [Create Custom Logger](TBA)
