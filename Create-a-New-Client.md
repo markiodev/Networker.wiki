@@ -1,3 +1,5 @@
+The ClientBuilder class provides various methods to help create an instance of IClient.
+
 ````csharp
 var client = new ClientBuilder()
                 .UseIp("127.0.0.1")
