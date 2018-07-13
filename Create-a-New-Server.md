@@ -1,3 +1,5 @@
+The ServerBuilder class provides various methods to help create an instance of IServer.
+
 ````csharp
 var server = new ServerBuilder()
                 .UseTcp(10000)
