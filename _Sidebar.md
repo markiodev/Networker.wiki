@@ -4,8 +4,8 @@
 # How-to
 * [Server](Server)
 * [Client](Client)
-* [Packets](Create-a-New-Packet)
-* [Packet Handler](Create-a-New-Packet-Handler)
+* [Packets](Packets)
+* [Packet Handler](Packet-Handler)
 * [Packet Handler Module](Packet-Handler-Module)
 * [Logging](TBA)
 
