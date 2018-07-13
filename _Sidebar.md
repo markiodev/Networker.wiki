@@ -2,8 +2,8 @@
 * [Basic Tutorial](TBA)
 
 # How-to
-* [Server](Create-a-New-Server)
-* [Client](Create-a-New-Client)
+* [Server](Server)
+* [Client](Client)
 * [Packets](Create-a-New-Packet)
 * [Packet Handler](Create-a-New-Packet-Handler)
 * [Packet Handler Module](Packet-Handler-Module)
