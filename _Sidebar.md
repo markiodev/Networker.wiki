@@ -4,7 +4,7 @@
 # How-to
 * [Server](Server)
 * [Client](Client)
-* [Packets](Packets)
+* [Packets (ZeroFormatter)](Packets-(ZeroFormatter))
 * [Packet Handler](Packet-Handler)
 * [Packet Handler Module](Packet-Handler-Module)
 * [Logging](Logging)
