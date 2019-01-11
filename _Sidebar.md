@@ -10,7 +10,6 @@
 * [Logging](Logging)
 
 # Advanced
-* [Create Custom Logger](TBA)
 * [Integrating with Unity](TBA)
 
 ## Helpers
