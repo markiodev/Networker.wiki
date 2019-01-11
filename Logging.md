@@ -1,10 +1,14 @@
-A type of Logger can be registered with either the client or server by calling the UseLogger method. By default we provide the ConsoleLogger.
+## Configuring the logger
+The logger can be configured using the ILoggingBuilder provided by Microsoft.Extensions.Logging.
 
 ````csharp
 var server = new ServerBuilder()
-                .UseTcp(10000)
-                .UseLogger<ConsoleLogger>()
-                .SetLogLevel(LogLevel.Info)
+                .ConfigureLogging(loggingBuilder =>
+                                    {
+                                        loggingBuilder.AddConsole();
+                                        loggingBuilder.SetMinimumLevel(
+                                            LogLevel.Debug);
+                                    })
                 .Build();
 ````
 
@@ -16,7 +20,7 @@ public class PingPacketHandler : PacketHandlerBase<PingPacket>
 {
     private readonly ILogger logger;
 
-    public PingPacketHandler(ILogger logger, IPacketSerialiser serialiser)
+    public PingPacketHandler(ILogger<PingPacketHandler> logger, IPacketSerialiser serialiser)
         : base(serialiser)
     {
         this.logger = logger;
@@ -28,13 +32,3 @@ public class PingPacketHandler : PacketHandlerBase<PingPacket>
     }
 }
 ````
-
-## Log Types
-**Debug**
-> Information interesting for Developers, when trying to debug a problem.
-
-**Info**
-> Information interesting for Support staff trying to figure out the context of a given error.
-
-**Error**
-> Problems and Errors depending on level of damage.
